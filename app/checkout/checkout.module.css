@@ -1,0 +1,347 @@
+.page {
+  min-height: 100vh;
+  background: #fff;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.breadcrumb {
+  font-size: 13px;
+  color: #888;
+  margin-bottom: 20px;
+}
+
+.breadcrumb a {
+  color: #333;
+  text-decoration: underline;
+}
+
+.orderTypeTabs {
+  display: flex;
+  gap: 0;
+  margin-bottom: 24px;
+}
+
+.orderTypeBtn {
+  padding: 10px 24px;
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  cursor: pointer;
+  font-size: 14px;
+  color: #555;
+  border-radius: 4px;
+  margin-right: 8px;
+}
+
+.orderTypeActive {
+  background: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
+  border-radius: 20px;
+}
+
+.mainContent {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 24px;
+}
+
+.leftSection {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.servingTime {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+}
+
+.deliveryIcon {
+  font-size: 32px;
+}
+
+.servingLabel {
+  font-size: 12px;
+  color: #888;
+}
+
+.servingValue {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.formCard {
+  background: #fff;
+  border: 2px dashed #a0c4ff;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.formTitle {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #1a1a1a;
+}
+
+.formRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 16px;
+}
+
+.label {
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 4px;
+}
+
+.input {
+  padding: 10px 12px;
+  border: 1px solid #e5e5e5;
+  border-radius: 6px;
+  font-size: 14px;
+  background: #f9f9f9;
+  width: 100%;
+}
+
+.input:focus {
+  border-color: #aaa;
+  background: #fff;
+}
+
+.checkboxLabel {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+.signInLink {
+  color: var(--primary);
+  text-decoration: underline;
+}
+
+.paymentOption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.radioLabel {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.cardSuffix {
+  color: #aaa;
+  font-size: 12px;
+  margin-left: 8px;
+}
+
+.mastercardIcon {
+  font-size: 20px;
+}
+
+.proceedBtn {
+  margin-top: 20px;
+  padding: 12px 28px;
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: 24px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.proceedBtn:hover {
+  background: var(--primary-dark);
+}
+
+.cartSection {
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+  padding: 16px;
+  height: fit-content;
+  position: sticky;
+  top: 20px;
+}
+
+.yourItems {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.cartItem {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+  align-items: center;
+}
+
+.cartItemImg {
+  width: 56px;
+  height: 56px;
+  border-radius: 8px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.cartItemInfo {
+  flex: 1;
+}
+
+.cartItemName {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.cartItemQty {
+  font-size: 11px;
+  color: #888;
+}
+
+.cartItemPrice {
+  font-size: 13px;
+}
+
+.qtyControl {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+}
+
+.qtyBtn {
+  width: 22px;
+  height: 22px;
+  border: 1px solid #ddd;
+  border-radius: 50%;
+  background: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary);
+}
+
+.tipSection {
+  border-top: 1px solid #f0f0f0;
+  padding-top: 12px;
+  margin-top: 4px;
+  margin-bottom: 12px;
+}
+
+.tipLabel {
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+.tipButtons {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.tipBtn {
+  padding: 6px 12px;
+  border: 1px solid #e5e5e5;
+  border-radius: 20px;
+  background: #fff;
+  font-size: 12px;
+  cursor: pointer;
+  color: #555;
+}
+
+.tipActive {
+  background: #ffe5e5;
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.priceSummary {
+  border-top: 1px solid #f0f0f0;
+  padding-top: 12px;
+  margin-bottom: 16px;
+}
+
+.priceRow {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 13px;
+  color: #555;
+}
+
+.totalRow {
+  font-weight: 700;
+  color: #1a1a1a;
+  font-size: 14px;
+  border-top: 1px solid #f0f0f0;
+  padding-top: 8px;
+  margin-top: 4px;
+}
+
+.priceRed {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.checkoutBtn {
+  width: 100%;
+  padding: 12px;
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: 24px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.checkoutBtn:hover {
+  background: var(--primary-dark);
+}
+
+@media (max-width: 768px) {
+  .mainContent {
+    grid-template-columns: 1fr;
+  }
+  .formRow {
+    grid-template-columns: 1fr;
+  }
+}

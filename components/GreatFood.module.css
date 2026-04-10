@@ -1,0 +1,128 @@
+.section {
+  padding: 32px 0;
+  background: #fff;
+}
+
+.inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.headerSection {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.mainTitle {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #888;
+}
+
+.listsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.listHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 0;
+  margin-bottom: 8px;
+}
+
+.listIcon {
+  font-size: 18px;
+}
+
+.listTitle {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.listItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid #f5f5f5;
+}
+
+.listImg {
+  width: 56px;
+  height: 48px;
+  border-radius: 6px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.listInfo {
+  flex: 1;
+}
+
+.listName {
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.listCuisine {
+  font-size: 11px;
+  color: #888;
+  margin-bottom: 2px;
+}
+
+.listRating {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 11px;
+}
+
+.star {
+  color: #f5a623;
+}
+
+.reviews {
+  color: #aaa;
+}
+
+.heartBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  color: #ccc;
+}
+
+.viewAllBtn {
+  margin-top: 12px;
+  padding: 8px 20px;
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: 16px;
+  font-size: 12px;
+  cursor: pointer;
+  align-self: flex-start;
+}
+
+@media (max-width: 768px) {
+  .listsGrid {
+    grid-template-columns: 1fr;
+  }
+}

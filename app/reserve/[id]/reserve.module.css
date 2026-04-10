@@ -1,0 +1,250 @@
+.page {
+  min-height: 100vh;
+  background: #fff;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.breadcrumb {
+  font-size: 13px;
+  color: #888;
+  margin-bottom: 20px;
+}
+
+.breadcrumb a {
+  color: #333;
+  text-decoration: underline;
+}
+
+.restaurantHeader {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 24px;
+  align-items: flex-start;
+}
+
+.restaurantImg {
+  width: 160px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.restaurantInfo {
+  flex: 1;
+}
+
+.ratingRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.stars {
+  color: #f5a623;
+  font-size: 16px;
+}
+
+.ratingText {
+  color: #555;
+  font-size: 13px;
+}
+
+.restaurantName {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.cuisine {
+  color: #555;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.locationRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+  color: #555;
+}
+
+.shareBtn, .saveBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #555;
+  font-size: 13px;
+}
+
+.tabsBar {
+  display: flex;
+  gap: 0;
+  border-bottom: 1px solid #e5e5e5;
+  margin-bottom: 24px;
+  background: #f8f8f8;
+  padding: 8px;
+  border-radius: 4px;
+}
+
+.tabBtn {
+  padding: 10px 20px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  color: #555;
+  font-weight: 500;
+  border-radius: 4px;
+}
+
+.tabActive {
+  background: var(--primary);
+  color: #fff;
+}
+
+.mainContent {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 24px;
+}
+
+.leftSection {
+  flex: 1;
+}
+
+.reservationCard {
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.cardTitle {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.selectRow {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.selectBox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  padding: 10px 12px;
+  flex: 1;
+  min-width: 140px;
+}
+
+.selectIcon {
+  font-size: 16px;
+}
+
+.selectEl {
+  border: none;
+  background: none;
+  font-size: 14px;
+  color: #555;
+  cursor: pointer;
+  outline: none;
+  flex: 1;
+}
+
+.slotTitle {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.slotsGrid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.slotBtn {
+  padding: 10px 8px;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 13px;
+  cursor: pointer;
+  color: #333;
+  text-align: center;
+  transition: all 0.2s;
+}
+
+.slotBtn:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.slotActive {
+  background: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
+}
+
+.proceedBtn {
+  padding: 12px 28px;
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: 24px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.proceedBtn:hover {
+  background: var(--primary-dark);
+}
+
+.rightSection {
+  background: #fff;
+  padding: 20px;
+}
+
+.infoTitle {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.infoSubtitle {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #1a1a1a;
+}
+
+.infoText {
+  font-size: 13px;
+  color: #666;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .mainContent {
+    grid-template-columns: 1fr;
+  }
+  .slotsGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
